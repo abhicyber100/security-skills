@@ -310,11 +310,6 @@ Use mobile-sast to verify whether this fix closes the hardcoded-key finding.
 
 ---
 
-## Attribution & License
-
-These skills include content derived from open OWASP and MASTG sources:
-
-- **OWASP Cheat Sheet Series** — CC BY-SA 4.0 / CC0; see `pentest-playbooks/references/` and `pentest-playbooks/SKILL.md`.
-- **OWASP Mobile Application Security Testing Guide (MASTG)** — CC BY-SA 4.0; see `mobile-sast/references/MASTG-LICENSE.md` and `mobile-sast/SKILL.md`.
+## License
 
 The repository is provided under **CC BY-SA 4.0**. See [`LICENSE`](LICENSE) for details.
