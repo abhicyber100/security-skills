@@ -1,6 +1,6 @@
 # Security Skills
 
-A collection of Agent Skills for **authorized** security work: application/API/cloud/infrastructure penetration testing and Android/iOS security review.
+A collection of Agent Skills for **authorized** security work: application/API/cloud penetration testing, structured web application and API testing, and Android/iOS security review.
 
 The skills support **both static analysis and dynamic analysis**:
 
@@ -18,6 +18,7 @@ Each skill is a self-contained folder with a `SKILL.md` file and bundled referen
 | Skill | What it is | Best for |
 | --- | --- | --- |
 | [`pentest-playbooks`](pentest-playbooks/) | Offensive security field reference built on the complete OWASP Cheat Sheet Series (146 cheat sheets) plus 10 testing playbooks. | Static code/config review and dynamic testing across apps, APIs, cloud, infrastructure, AI/LLM, and more. |
+| [`web-pentest-methodology`](web-pentest-methodology/) | Complete web application and API penetration testing methodology: 134 test cases across 13 categories, 11 phase playbooks, full guide, and coverage checklist. | Planning and running a structured web/API pentest, writing test plans, tracking coverage, and looking up specific test cases. |
 | [`mobile-sast`](mobile-sast/) | Source-based Android and iOS security review mapped to OWASP MASTG, with 135 test IDs, playbooks, helper scripts, and bundled Semgrep rules. | Mobile source review, release configuration audits, scanner triage, and fix verification. |
 
 ### 1. `pentest-playbooks`
@@ -48,7 +49,25 @@ A two-layer reference for authorized offensive security work:
 - Covers **static analysis** (secure code review, insecure patterns, configuration weaknesses) and **dynamic analysis** (live testing, payload selection, exploitation, confirmation, triage).
 - Reports include reproduction steps, impact, severity, and authoritative remediation.
 
-### 2. `mobile-sast`
+### 2. `web-pentest-methodology`
+
+A full, engagement-ready methodology for authorized web application and API testing:
+
+- **11 phase playbooks** (`references/playbooks/`) with quick triage, objectives, test steps, real commands/payloads, finding signals, tools, and full-test pointers.
+- **Complete methodology guide** (`references/document/`) with every test case in depth.
+- **Coverage checklist** (`references/CHECKLIST.md` and `checklist.json`) to prove what was tested.
+- **Index** (`references/INDEX.md`) of all 134 tests with stable test IDs.
+
+**Categories covered:** information gathering, configuration and deployment, identity management, authentication, authorization, session management, injection, error handling, weak cryptography, business logic, client-side, API testing, and WebAssembly.
+
+**Key features**
+
+- Default engagement order: recon → configuration → identity/auth → authorization/session → injection → error/crypto → business logic → client-side → API/WASM → reporting.
+- Look up any exact test ID (for example, the authorization test for IDOR) and get the test procedure and links.
+- Checklists can be used as working notes to track tested, inapplicable, and unresolved items.
+- Pairs naturally with `pentest-playbooks` (the methodology tells you how to *find and prove*; cheat sheets give the *fix*).
+
+### 3. `mobile-sast`
 
 A read-only source review workflow for Android and iOS applications:
 
@@ -105,6 +124,14 @@ security-skills/
 │       ├── assets/
 │       ├── INDEX.md
 │       └── Mapping_*.md             # Top 10, Proactive Controls, ASVS, MASVS
+├── web-pentest-methodology/
+│   ├── SKILL.md
+│   └── references/
+│       ├── playbooks/               # 11 phase playbooks
+│       ├── document/                # Full methodology guide
+│       ├── CHECKLIST.md
+│       ├── checklist.json
+│       └── INDEX.md
 └── mobile-sast/
     ├── SKILL.md
     ├── agents/
@@ -148,14 +175,14 @@ Install globally:
 
 ```bash
 mkdir -p ~/.claude/skills
-cp -r ~/security-skills/{pentest-playbooks,mobile-sast} ~/.claude/skills/
+cp -r ~/security-skills/{pentest-playbooks,web-pentest-methodology,mobile-sast} ~/.claude/skills/
 ```
 
 Or install for one project:
 
 ```bash
 mkdir -p .claude/skills
-cp -r ~/security-skills/{pentest-playbooks,mobile-sast} .claude/skills/
+cp -r ~/security-skills/{pentest-playbooks,web-pentest-methodology,mobile-sast} .claude/skills/
 ```
 
 **Use it**
@@ -164,7 +191,7 @@ cp -r ~/security-skills/{pentest-playbooks,mobile-sast} .claude/skills/
 
 ```text
 /pentest-playbooks Review this Express API for IDOR, mass assignment, and JWT issues.
-/pentest-playbooks Perform static analysis on this codebase for injection and authorization flaws.
+/web-pentest-methodology Create a test plan for https://staging.example.com (in scope).
 /mobile-sast Review the android/ module for release configuration and WebView issues.
 ```
 
@@ -184,14 +211,14 @@ Install globally:
 
 ```bash
 mkdir -p ~/.agents/skills
-cp -r ~/security-skills/{pentest-playbooks,mobile-sast} ~/.agents/skills/
+cp -r ~/security-skills/{pentest-playbooks,web-pentest-methodology,mobile-sast} ~/.agents/skills/
 ```
 
 Or install for one project:
 
 ```bash
 mkdir -p .agents/skills
-cp -r ~/security-skills/{pentest-playbooks,mobile-sast} .agents/skills/
+cp -r ~/security-skills/{pentest-playbooks,web-pentest-methodology,mobile-sast} .agents/skills/
 ```
 
 Restart Codex if the skills do not appear immediately.
@@ -202,7 +229,7 @@ Reference the skill with `$name` or describe the task naturally:
 
 ```text
 $pentest-playbooks Audit this Django app for authorization and injection bugs.
-$pentest-playbooks Run a dynamic assessment plan for the in-scope staging API.
+$web-pentest-methodology Give me the checks for HTTP request smuggling.
 $mobile-sast Triage these mobile scanner alerts against this iOS project.
 ```
 
@@ -220,21 +247,21 @@ Install globally for all Antigravity surfaces:
 
 ```bash
 mkdir -p ~/.gemini/config/skills
-cp -r ~/security-skills/{pentest-playbooks,mobile-sast} ~/.gemini/config/skills/
+cp -r ~/security-skills/{pentest-playbooks,web-pentest-methodology,mobile-sast} ~/.gemini/config/skills/
 ```
 
 Or install into one workspace:
 
 ```bash
 mkdir -p .agents/skills
-cp -r ~/security-skills/{pentest-playbooks,mobile-sast} .agents/skills/
+cp -r ~/security-skills/{pentest-playbooks,web-pentest-methodology,mobile-sast} .agents/skills/
 ```
 
 In the Antigravity CLI you can run `/skills` to list them and `/skills reload` after installing. Skills are loaded automatically when relevant, or invoked with `/<skill-name>`:
 
 ```text
 /pentest-playbooks Find authentication and session flaws in this codebase.
-/pentest-playbooks Test this in-scope API for BOLA and business-logic issues.
+/web-pentest-methodology Build a coverage checklist for this API assessment.
 /mobile-sast Review the Android release build for exported components and storage issues.
 ```
 
@@ -255,12 +282,12 @@ If your agent runtime (for example, an OpenRouter-compatible coding agent or the
 ```bash
 export OPENROUTER_API_KEY="sk-or-v1-..."
 python3 ~/security-skills/examples/openrouter_skill.py \
-  --skill pentest-playbooks \
+  --skill web-pentest-methodology \
   --model anthropic/claude-sonnet-4.5 \
-  --prompt "Perform static analysis on this codebase and list the highest-impact findings."
+  --prompt "Give me a test plan for authorization checks and the first steps for testing IDOR on our in-scope staging API."
 ```
 
-- `--skill` selects a skill directory from the repo (for example, `pentest-playbooks` or `mobile-sast`).
+- `--skill` selects a skill directory from the repo (`pentest-playbooks`, `web-pentest-methodology`, or `mobile-sast`).
 - `--model` accepts any OpenRouter model ID (default: `openrouter/auto`).
 - `--repo` defaults to the repository containing the script, so relative references resolve correctly.
 - The model gets `read_file`, `list_directory`, and `run_command` tools so it can open referenced files and run the `mobile-sast` helper scripts. Review the tool policy before pointing it at a real target.
@@ -301,6 +328,10 @@ Use pentest-playbooks to map these findings to OWASP ASVS and write remediation.
 # pentest-playbooks — dynamic analysis
 Use pentest-playbooks to test this in-scope staging API for BOLA and mass assignment.
 Use pentest-playbooks to pick payloads for a blind NoSQL injection in a JSON login endpoint.
+
+# web-pentest-methodology
+/web-pentest-methodology Give me a full engagement plan and coverage checklist for this bug bounty scope.
+/web-pentest-methodology Explain the session-management tests and how to run them safely.
 
 # mobile-sast
 Use mobile-sast to review the Android productionRelease variant for backup, deep link, and WebView issues.
