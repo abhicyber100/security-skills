@@ -1,0 +1,136 @@
+platform	domain	test	title	API_search_terms	MASWE	best_practices	knowledge	type
+android	MASVS-AUTH	MASTG-TEST-0326	References to APIs Allowing Fallback to Non-Biometric Authentication	BiometricPrompt, BiometricManager.Authenticators, setAllowedAuthenticators	MASWE-0021	MASTG-BEST-0031	MASTG-KNOW-0001	static, code
+android	MASVS-AUTH	MASTG-TEST-0327	References to APIs for Event-Bound Biometric Authentication	BiometricPrompt, BiometricPrompt.CryptoObject, authenticate	MASWE-0020	MASTG-BEST-0036	MASTG-KNOW-0001, MASTG-KNOW-0043, MASTG-KNOW-0047, MASTG-KNOW-0012	static, code
+android	MASVS-AUTH	MASTG-TEST-0328	References to APIs Detecting Biometric Enrollment Changes	KeyGenParameterSpec.Builder, setInvalidatedByBiometricEnrollment	MASWE-0022	MASTG-BEST-0037	MASTG-KNOW-0001	static, code
+android	MASVS-AUTH	MASTG-TEST-0329	References to APIs Enforcing Authentication without Explicit User Action	BiometricPrompt.PromptInfo.Builder, setConfirmationRequired	MASWE-0020	MASTG-BEST-0038	MASTG-KNOW-0001	static, code
+android	MASVS-AUTH	MASTG-TEST-0330	References to APIs for Keys used in Biometric Authentication with Extended Validity Duration	KeyGenParameterSpec.Builder, setUserAuthenticationParameters, setUserAuthenticationValidityDurationSeconds	MASWE-0020	MASTG-BEST-0036	MASTG-KNOW-0001, MASTG-KNOW-0043, MASTG-KNOW-0047, MASTG-KNOW-0012	static, code
+android	MASVS-CODE	MASTG-TEST-0222	Position Independent Code (PIC) Not Enabled		MASWE-0045		MASTG-KNOW-0006	static, code
+android	MASVS-CODE	MASTG-TEST-0223	Stack Canaries Not Enabled		MASWE-0045		MASTG-KNOW-0006	static, code
+android	MASVS-CODE	MASTG-TEST-0245	References to Platform Version APIs	Build	MASWE-0041			static, code
+android	MASVS-CODE	MASTG-TEST-0272	Identify Dependencies with Known Vulnerabilities in the Android Project		MASWE-0044			static, code
+android	MASVS-CODE	MASTG-TEST-0274	Dependencies with Known Vulnerabilities in the App's SBOM		MASWE-0044			static, developer
+android	MASVS-CODE	MASTG-TEST-0337	References to Object Deserialization of Untrusted Data		MASWE-0050		MASTG-KNOW-0021	static, code
+android	MASVS-CODE	MASTG-TEST-0339	SQL Injection in Content Providers		MASWE-0050	MASTG-BEST-0039	MASTG-KNOW-0117	static, code
+android	MASVS-CODE	MASTG-TEST-0372	Implicit Intents Used for Internal App Communication		MASWE-0032	MASTG-BEST-0056	MASTG-KNOW-0025	static, code, manual
+android	MASVS-CODE	MASTG-TEST-0374	References to Implicit Intents Carrying Sensitive Extras		MASWE-0032	MASTG-BEST-0056	MASTG-KNOW-0025	static, code, manual
+android	MASVS-CODE	MASTG-TEST-0392	References to Enforced Updating APIs		MASWE-0043		MASTG-KNOW-0023	static, code, manual
+android	MASVS-CODE	MASTG-TEST-0398	References to WebViewClient URL Loading Handlers	WebView, WebViewClient, shouldOverrideUrlLoading, shouldInterceptRequest, setWebViewClient	MASWE-0035		MASTG-KNOW-0018	static, code, manual
+android	MASVS-CODE	MASTG-TEST-0399	SafeBrowsing Disabled	WebView, WebSettings, EnableSafeBrowsing, setSafeBrowsingEnabled	MASWE-0035		MASTG-KNOW-0018	static, config, code
+android	MASVS-CRYPTO	MASTG-TEST-0204	Insecure Random API Usage		MASWE-0012	MASTG-BEST-0001	MASTG-KNOW-0013	static, code, manual
+android	MASVS-CRYPTO	MASTG-TEST-0205	Non-random Sources Usage		MASWE-0012	MASTG-BEST-0001	MASTG-KNOW-0013	static, code, manual
+android	MASVS-CRYPTO	MASTG-TEST-0208	Insufficient Key Sizes		MASWE-0013		MASTG-KNOW-0012	static, code
+android	MASVS-CRYPTO	MASTG-TEST-0212	Use of Hardcoded Cryptographic Keys in Code		MASWE-0003		MASTG-KNOW-0012	static, code
+android	MASVS-CRYPTO	MASTG-TEST-0221	Broken Symmetric Encryption Algorithms		MASWE-0007	MASTG-BEST-0009		static, code, manual
+android	MASVS-CRYPTO	MASTG-TEST-0232	Broken Symmetric Encryption Modes		MASWE-0007	MASTG-BEST-0005		static, code, manual
+android	MASVS-CRYPTO	MASTG-TEST-0307	References to Asymmetric Key Pairs Used For Multiple Purposes		MASWE-0007		MASTG-KNOW-0012	static, code
+android	MASVS-CRYPTO	MASTG-TEST-0312	References to Explicit Security Provider in Cryptographic APIs		MASWE-0007	MASTG-BEST-0020	MASTG-KNOW-0011	static, code
+android	MASVS-NETWORK	MASTG-TEST-0217	Insecure TLS Protocols Explicitly Allowed in Code		MASWE-0026			static, code
+android	MASVS-NETWORK	MASTG-TEST-0233	Hardcoded HTTP URLs		MASWE-0026			static, code
+android	MASVS-NETWORK	MASTG-TEST-0234	Missing Implementation of Server Hostname Verification with SSLSockets		MASWE-0027			static, code
+android	MASVS-NETWORK	MASTG-TEST-0235	Android App Configurations Allowing Cleartext Traffic		MASWE-0026		MASTG-KNOW-0014	static, code
+android	MASVS-NETWORK	MASTG-TEST-0242	Missing Certificate Pinning in Network Security Configuration		MASWE-0028		MASTG-KNOW-0014, MASTG-KNOW-0015	static, code
+android	MASVS-NETWORK	MASTG-TEST-0243	Expired Certificate Pins in the Network Security Configuration		MASWE-0028		MASTG-KNOW-0014, MASTG-KNOW-0015	static, code
+android	MASVS-NETWORK	MASTG-TEST-0282	Unsafe Custom Trust Evaluation		MASWE-0027	MASTG-BEST-0021	MASTG-KNOW-0010	static, code, manual
+android	MASVS-NETWORK	MASTG-TEST-0283	Incorrect Implementation of Server Hostname Verification		MASWE-0027			static, code, manual
+android	MASVS-NETWORK	MASTG-TEST-0284	Incorrect SSL Error Handling in WebViews		MASWE-0027	MASTG-BEST-0021	MASTG-KNOW-0010	static, code, manual
+android	MASVS-NETWORK	MASTG-TEST-0285	Outdated Android Version Allowing Trust in User-Provided CAs		MASWE-0027		MASTG-KNOW-0014	static, code
+android	MASVS-NETWORK	MASTG-TEST-0286	Network Security Configuration Allowing Trust in User-Provided CAs		MASWE-0027		MASTG-KNOW-0014	static, code
+android	MASVS-NETWORK	MASTG-TEST-0295	GMS Security Provider Not Updated		MASWE-0027	MASTG-BEST-0020	MASTG-KNOW-0011, MASTG-KNOW-0010	static, code
+android	MASVS-PLATFORM	MASTG-TEST-0250	References to Content Provider Access in WebViews	WebView, WebSettings, getSettings, ContentProvider, setAllowContentAccess, setAllowUniversalAccessFromFileURLs, setJavaScriptEnabled	MASWE-0034	MASTG-BEST-0011, MASTG-BEST-0012, MASTG-BEST-0013, MASTG-BEST-0049	MASTG-KNOW-0018	static, code
+android	MASVS-PLATFORM	MASTG-TEST-0252	References to Local File Access in WebViews	WebView, WebSettings, getSettings, setAllowFileAccess, setAllowFileAccessFromFileURLs, setAllowUniversalAccessFromFileURLs	MASWE-0034	MASTG-BEST-0010, MASTG-BEST-0011, MASTG-BEST-0012	MASTG-KNOW-0018	static, code
+android	MASVS-PLATFORM	MASTG-TEST-0258	References to Keyboard Caching Attributes in UI Elements		MASWE-0036	MASTG-BEST-0019	MASTG-KNOW-0055	static, code
+android	MASVS-PLATFORM	MASTG-TEST-0291	References to Screen Capturing Prevention APIs		MASWE-0038	MASTG-BEST-0014	MASTG-KNOW-0053	static, code
+android	MASVS-PLATFORM	MASTG-TEST-0315	Sensitive Data Exposed via Notifications	NotificationManager	MASWE-0037	MASTG-BEST-0027	MASTG-KNOW-0054	static, code
+android	MASVS-PLATFORM	MASTG-TEST-0316	App Exposing User Authentication Data in Text Input Fields		MASWE-0036, MASWE-0040			static, code, manual
+android	MASVS-PLATFORM	MASTG-TEST-0334	Native Code Exposed Through WebViews		MASWE-0034	MASTG-BEST-0011, MASTG-BEST-0012, MASTG-BEST-0013, MASTG-BEST-0035	MASTG-KNOW-0018	static, code, manual
+android	MASVS-PLATFORM	MASTG-TEST-0340	References to Overlay Attack Protections	onFilterTouchEventForSecurity, setFilterTouchesWhenObscured, FLAG_WINDOW_IS_OBSCURED, FLAG_WINDOW_IS_PARTIALLY_OBSCURED	MASWE-0036	MASTG-BEST-0040	MASTG-KNOW-0022	static, code
+android	MASVS-PLATFORM	MASTG-TEST-0355	References to Unauthorized Database Access through Content Providers		MASWE-0018	MASTG-BEST-0049	MASTG-KNOW-0020, MASTG-KNOW-0117	static, config, manual
+android	MASVS-PLATFORM	MASTG-TEST-0357	References to Oversharing of File-Based Content Providers		MASWE-0018	MASTG-BEST-0049	MASTG-KNOW-0020, MASTG-KNOW-0117	static, config, code, manual
+android	MASVS-PLATFORM	MASTG-TEST-0364	Exported And Unprotected Activities That Expose Sensitive Functionality		MASWE-0018	MASTG-BEST-0052	MASTG-KNOW-0132, MASTG-KNOW-0017, MASTG-KNOW-0020	static, config, code, manual
+android	MASVS-PLATFORM	MASTG-TEST-0365	Exported And Unprotected Services That Expose Sensitive Functionality		MASWE-0018	MASTG-BEST-0052	MASTG-KNOW-0133, MASTG-KNOW-0017, MASTG-KNOW-0020	static, config, code, manual
+android	MASVS-PLATFORM	MASTG-TEST-0366	Exported And Unprotected Broadcast Receivers That Expose Sensitive Functionality		MASWE-0018	MASTG-BEST-0052	MASTG-KNOW-0134, MASTG-KNOW-0017, MASTG-KNOW-0020	static, config, code, manual
+android	MASVS-PLATFORM	MASTG-TEST-0381	References to Insecure PendingIntent Creation		MASWE-0032	MASTG-BEST-0063		static
+android	MASVS-PLATFORM	MASTG-TEST-0393	Use of Unverified App Links		MASWE-0029	MASTG-BEST-0070	MASTG-KNOW-0019	static, config
+android	MASVS-PLATFORM	MASTG-TEST-0394	Missing Input Validation in Custom URL Scheme Handlers	getData, getQueryParameter	MASWE-0029	MASTG-BEST-0071	MASTG-KNOW-0019	static, code, manual
+android	MASVS-PLATFORM	MASTG-TEST-0403	References to Accessibility Data Sensitivity APIs	View.setAccessibilityDataSensitive, View.setFilterTouchesWhenObscured, ACCESSIBILITY_DATA_SENSITIVE_YES, ACCESSIBILITY_DATA_SENSITIVE_NO, ACCESSIBILITY_DATA_SENSITIVE_AUTO	MASWE-0040	MASTG-BEST-0075	MASTG-KNOW-0143	static, code, manual
+android	MASVS-PRIVACY	MASTG-TEST-0254	Dangerous App Permissions		MASWE-0066		MASTG-KNOW-0017	static, code
+android	MASVS-PRIVACY	MASTG-TEST-0318	References to SDK APIs Known to Handle Sensitive User Data		MASWE-0073			static, code
+android	MASVS-RESILIENCE	MASTG-TEST-0224	Usage of Insecure APK Signature Version		MASWE-0056	MASTG-BEST-0006	MASTG-KNOW-0003	static, code
+android	MASVS-RESILIENCE	MASTG-TEST-0225	Usage of Insecure APK Signature Key Size		MASWE-0056		MASTG-KNOW-0003	static, code
+android	MASVS-RESILIENCE	MASTG-TEST-0226	Debuggable Flag Enabled in the AndroidManifest		MASWE-0063	MASTG-BEST-0007	MASTG-KNOW-0007	static, code
+android	MASVS-RESILIENCE	MASTG-TEST-0227	Debugging Enabled for WebViews		MASWE-0063	MASTG-BEST-0008	MASTG-KNOW-0028	static, code
+android	MASVS-RESILIENCE	MASTG-TEST-0247	References to APIs for Detecting Secure Screen Lock	KeyguardManager, BiometricManager#canAuthenticate	MASWE-0017		MASTG-KNOW-0001	static, code
+android	MASVS-RESILIENCE	MASTG-TEST-0265	References to StrictMode APIs		MASWE-0061			static, code
+android	MASVS-RESILIENCE	MASTG-TEST-0288	Debugging Symbols in Native Binaries		MASWE-0061			static, code
+android	MASVS-RESILIENCE	MASTG-TEST-0324	References to Root Detection Mechanisms		MASWE-0051	MASTG-BEST-0029, MASTG-BEST-0030	MASTG-KNOW-0027	static, code
+android	MASVS-RESILIENCE	MASTG-TEST-0338	References to Storage Integrity Check APIs	javax.crypto.Mac, java.security.Signature, java.security.MessageDigest	MASWE-0057	MASTG-BEST-0066	MASTG-KNOW-0036	static, code, manual
+android	MASVS-RESILIENCE	MASTG-TEST-0352	References to Debugging Detection APIs		MASWE-0064	MASTG-BEST-0007, MASTG-BEST-0029, MASTG-BEST-0047	MASTG-KNOW-0007, MASTG-KNOW-0028	static, code, manual
+android	MASVS-RESILIENCE	MASTG-TEST-0368	Insufficient Obfuscation of Security-Relevant Java/Kotlin Code		MASWE-0059	MASTG-BEST-0029	MASTG-KNOW-0033	static, code, manual
+android	MASVS-RESILIENCE	MASTG-TEST-0369	Insufficient Obfuscation of Security-Relevant Native Code		MASWE-0059	MASTG-BEST-0029	MASTG-KNOW-0033	static, package, manual
+android	MASVS-STORAGE	MASTG-TEST-0202	References to APIs and Permissions for Accessing External Storage	Environment#getExternalStoragePublicDirectory, Environment#getExternalStorageDirectory, Environment#getExternalFilesDir, Environment#getExternalCacheDir, MediaStore, WRITE_EXTERNAL_STORAGE, MANAGE_EXTERNAL_STORAGE	MASWE-0002		MASTG-KNOW-0042	static, code, manual
+android	MASVS-STORAGE	MASTG-TEST-0231	References to Logging APIs	Log, Logger, System.out.print, System.err.print, java.lang.Throwable#printStackTrace, android.util.Log	MASWE-0005	MASTG-BEST-0002	MASTG-KNOW-0049	static, code
+android	MASVS-STORAGE	MASTG-TEST-0262	References to Backup Configurations Not Excluding Sensitive Data		MASWE-0006	MASTG-BEST-0004	MASTG-KNOW-0050	static, code
+ios	MASVS-AUTH	MASTG-TEST-0266	References to APIs for Event-Bound Biometric Authentication	LAContext.evaluatePolicy	MASWE-0020		MASTG-KNOW-0056, MASTG-KNOW-0057	static, code
+ios	MASVS-AUTH	MASTG-TEST-0268	References to APIs Allowing Fallback to Non-Biometric Authentication	kSecAccessControlUserPresence, kSecAccessControlDevicePasscode, SecAccessControlCreateWithFlags	MASWE-0021		MASTG-KNOW-0056	static, code
+ios	MASVS-AUTH	MASTG-TEST-0270	References to APIs Detecting Biometric Enrollment Changes	kSecAccessControlBiometryCurrentSet, SecAccessControlCreateWithFlags	MASWE-0022		MASTG-KNOW-0056	static, code
+ios	MASVS-CODE	MASTG-TEST-0228	Position Independent Code (PIC) not Enabled		MASWE-0045		MASTG-KNOW-0061	static, code
+ios	MASVS-CODE	MASTG-TEST-0229	Stack Canaries Not enabled		MASWE-0045		MASTG-KNOW-0061	static, code
+ios	MASVS-CODE	MASTG-TEST-0230	Automatic Reference Counting (ARC) not enabled		MASWE-0045		MASTG-KNOW-0061	static, code
+ios	MASVS-CODE	MASTG-TEST-0273	Identify Dependencies with Known Vulnerabilities by Scanning Dependency Managers Artifacts		MASWE-0044			static, code
+ios	MASVS-CODE	MASTG-TEST-0275	Dependencies with Known Vulnerabilities in the App's SBOM		MASWE-0044			static, developer
+ios	MASVS-CODE	MASTG-TEST-0383	References to Enforced Updating APIs		MASWE-0043		MASTG-KNOW-0074	static, code, manual
+ios	MASVS-CODE	MASTG-TEST-0386	References to Object Deserialization of Untrusted Data		MASWE-0050	MASTG-BEST-0064	MASTG-KNOW-0075	static, code, manual
+ios	MASVS-CRYPTO	MASTG-TEST-0209	Insufficient Key Sizes		MASWE-0013			static, code
+ios	MASVS-CRYPTO	MASTG-TEST-0210	Broken Symmetric Encryption Algorithms		MASWE-0007			static, code, manual
+ios	MASVS-CRYPTO	MASTG-TEST-0211	Broken Hashing Algorithms		MASWE-0008			static, code, manual
+ios	MASVS-CRYPTO	MASTG-TEST-0213	Use of Hardcoded Cryptographic Keys in Code		MASWE-0003			static, code, manual
+ios	MASVS-CRYPTO	MASTG-TEST-0214	Hardcoded Cryptographic Keys in Files		MASWE-0003			static, code, manual
+ios	MASVS-CRYPTO	MASTG-TEST-0311	Insecure Random API Usage		MASWE-0012	MASTG-BEST-0025	MASTG-KNOW-0070	static, code, manual
+ios	MASVS-CRYPTO	MASTG-TEST-0317	Broken Symmetric Encryption Modes		MASWE-0007	MASTG-BEST-0005		static, code, manual
+ios	MASVS-NETWORK	MASTG-TEST-0321	Hardcoded HTTP URLs		MASWE-0026			static, code
+ios	MASVS-NETWORK	MASTG-TEST-0322	App Transport Security Configurations Allowing Cleartext Traffic		MASWE-0026		MASTG-KNOW-0071	static, code, manual
+ios	MASVS-NETWORK	MASTG-TEST-0323	Uses of Low-Level Networking APIs for Cleartext Traffic		MASWE-0026		MASTG-KNOW-0073	static, code, manual
+ios	MASVS-NETWORK	MASTG-TEST-0342	References to Weak ATS TLS Policy Exceptions in Info.plist		MASWE-0026	MASTG-BEST-0042	MASTG-KNOW-0071	static, code
+ios	MASVS-NETWORK	MASTG-TEST-0343	URLSession TLS Protocol Configuration		MASWE-0026	MASTG-BEST-0042	MASTG-KNOW-0071, MASTG-KNOW-0073	static, code, manual
+ios	MASVS-NETWORK	MASTG-TEST-0344	Network.framework TLS Protocol Configuration		MASWE-0026	MASTG-BEST-0043	MASTG-KNOW-0073	static, code, manual
+ios	MASVS-NETWORK	MASTG-TEST-0345	Embedded or Third-party TLS Stack Configuration		MASWE-0026	MASTG-BEST-0043	MASTG-KNOW-0073	static, code, manual
+ios	MASVS-NETWORK	MASTG-TEST-0385	Missing Certificate Pinning in ATS		MASWE-0028		MASTG-KNOW-0071, MASTG-KNOW-0072	static
+ios	MASVS-NETWORK	MASTG-TEST-0396	References to URLSessionDelegate Bypassing Certificate Validation		MASWE-0027	MASTG-BEST-0073	MASTG-KNOW-0072	static, code, manual
+ios	MASVS-NETWORK	MASTG-TEST-0397	References to WKNavigationDelegate Bypassing Certificate Validation		MASWE-0027	MASTG-BEST-0073	MASTG-KNOW-0072	static, code, manual
+ios	MASVS-PLATFORM	MASTG-TEST-0276	Use of the iOS General Pasteboard		MASWE-0036		MASTG-KNOW-0083	static, code, manual
+ios	MASVS-PLATFORM	MASTG-TEST-0278	Pasteboard Contents Not Cleared After Use		MASWE-0036		MASTG-KNOW-0083	static, code
+ios	MASVS-PLATFORM	MASTG-TEST-0279	Pasteboard Contents Not Expiring		MASWE-0036		MASTG-KNOW-0083	static, code
+ios	MASVS-PLATFORM	MASTG-TEST-0280	Pasteboard Contents Not Restricted to Local Device		MASWE-0036		MASTG-KNOW-0083	static, code
+ios	MASVS-PLATFORM	MASTG-TEST-0331	Use of Deprecated WebView APIs		MASWE-0035	MASTG-BEST-0032	MASTG-KNOW-0076	static, code
+ios	MASVS-PLATFORM	MASTG-TEST-0332	Attacker-Controlled URI in WebViews		MASWE-0035	MASTG-BEST-0034	MASTG-KNOW-0076	static, code, manual
+ios	MASVS-PLATFORM	MASTG-TEST-0333	Overly Broad File Read Access in WebViews		MASWE-0034	MASTG-BEST-0033	MASTG-KNOW-0076	static, code, manual
+ios	MASVS-PLATFORM	MASTG-TEST-0335	WebView File Origin Access Relaxed by Configuration		MASWE-0034	MASTG-BEST-0033	MASTG-KNOW-0076	static, code, manual
+ios	MASVS-PLATFORM	MASTG-TEST-0346	References to APIs Hiding Sensitive Data in Text Input Fields		MASWE-0036	MASTG-BEST-0044	MASTG-KNOW-0121, MASTG-KNOW-0141	static, code, manual
+ios	MASVS-PLATFORM	MASTG-TEST-0370	Missing Input Validation in Custom URL Scheme Handlers	onOpenURL, URLComponents, URLQueryItem	MASWE-0029	MASTG-BEST-0045, MASTG-BEST-0054	MASTG-KNOW-0079	static, code
+ios	MASVS-PLATFORM	MASTG-TEST-0371	Missing Source Validation in Custom URL Scheme Handlers	scene:openURLContexts:, UIOpenURLContext.options.sourceApplication	MASWE-0029	MASTG-BEST-0045, MASTG-BEST-0055	MASTG-KNOW-0079	static, code
+ios	MASVS-PLATFORM	MASTG-TEST-0376	References to Native Bridge APIs in WebViews		MASWE-0034	MASTG-BEST-0058	MASTG-KNOW-0076	static, code
+ios	MASVS-PLATFORM	MASTG-TEST-0377	References to `evaluateJavaScript` Used as Bridge Reply in `WKScriptMessageHandler`		MASWE-0034	MASTG-BEST-0062	MASTG-KNOW-0076, MASTG-KNOW-0139	static, code, manual
+ios	MASVS-PLATFORM	MASTG-TEST-0378	References to Password Fields in WebView-Loaded HTML		MASWE-0034	MASTG-BEST-0059, MASTG-BEST-0060	MASTG-KNOW-0076, MASTG-KNOW-0139	static, code, manual
+ios	MASVS-PLATFORM	MASTG-TEST-0379	References to `evaluateJavaScript` Without Content World Isolation		MASWE-0034	MASTG-BEST-0061	MASTG-KNOW-0076, MASTG-KNOW-0139	static, code
+ios	MASVS-PLATFORM	MASTG-TEST-0380	References to `evaluateJavaScript` Writing Sensitive Data into WebView DOM		MASWE-0034	MASTG-BEST-0059	MASTG-KNOW-0076, MASTG-KNOW-0139	static, code, manual
+ios	MASVS-PLATFORM	MASTG-TEST-0389	References to the App-Wide Restriction of Custom Keyboards		MASWE-0031	MASTG-BEST-0069	MASTG-KNOW-0082, MASTG-KNOW-0141	static, code, manual
+ios	MASVS-PLATFORM	MASTG-TEST-0390	Full Access Requested by a Custom Keyboard Extension		MASWE-0066	MASTG-BEST-0069	MASTG-KNOW-0082, MASTG-KNOW-0141	static, code, manual
+ios	MASVS-PLATFORM	MASTG-TEST-0395	Missing Input Validation in Universal Link Handlers	continueUserActivity, webpageURL, NSUserActivityTypeBrowsingWeb, URLComponents, URLQueryItem	MASWE-0029	MASTG-BEST-0072	MASTG-KNOW-0080	static, code, manual
+ios	MASVS-PRIVACY	MASTG-TEST-0281	Undeclared Known Tracking Domains		MASWE-0074			static, dynamic
+ios	MASVS-PRIVACY	MASTG-TEST-0360	Purpose String Accuracy for Reachable Protected Resource Access		MASWE-0066	MASTG-BEST-0051	MASTG-KNOW-0077	static, config, manual
+ios	MASVS-PRIVACY	MASTG-TEST-0362	Entitlements for Unjustified Capability Exposure		MASWE-0066	MASTG-BEST-0051	MASTG-KNOW-0077	static, package, manual
+ios	MASVS-RESILIENCE	MASTG-TEST-0219	Testing for Debugging Symbols		MASWE-0061		MASTG-KNOW-0063	static, code
+ios	MASVS-RESILIENCE	MASTG-TEST-0220	Usage of Outdated Code Signature Format		MASWE-0056		MASTG-KNOW-0058	static, code
+ios	MASVS-RESILIENCE	MASTG-TEST-0240	Jailbreak Detection in Code		MASWE-0051		MASTG-KNOW-0084	static, code
+ios	MASVS-RESILIENCE	MASTG-TEST-0248	References to APIs for Detecting Secure Screen Lock	LAContext.canEvaluatePolicy, kSecAttrAccessibleWhenPasscodeSetThisDeviceOnly	MASWE-0017		MASTG-KNOW-0056	static, code
+ios	MASVS-RESILIENCE	MASTG-TEST-0261	Debuggable Entitlement Enabled in the entitlements.plist		MASWE-0063		MASTG-KNOW-0062	static, code
+ios	MASVS-RESILIENCE	MASTG-TEST-0358	Implementation Details Exposure Through Logging APIs		MASWE-0061	MASTG-BEST-0022	MASTG-KNOW-0064, MASTG-KNOW-0101	static, code
+ios	MASVS-RESILIENCE	MASTG-TEST-0387	References to Storage Integrity Check APIs	HMAC, CCHmac, CCHmacFinal, CC_SHA256, CC_SHA512, SecKeyCreateSignature	MASWE-0057	MASTG-BEST-0065	MASTG-KNOW-0086	static, code, manual
+ios	MASVS-RESILIENCE	MASTG-TEST-0391	Insufficient Obfuscation of Security-Relevant Native Code		MASWE-0059	MASTG-BEST-0029	MASTG-KNOW-0089	static, package, manual
+ios	MASVS-RESILIENCE	MASTG-TEST-0401	References to Debugging Detection APIs	ptrace, PT_DENY_ATTACH, sysctl, KERN_PROC_PID, P_TRACED, getppid, task_get_exception_ports, EXC_MASK_BREAKPOINT	MASWE-0064	MASTG-BEST-0029, MASTG-BEST-0074	MASTG-KNOW-0085	static, code, manual
+ios	MASVS-STORAGE	MASTG-TEST-0215	Sensitive Data Not Marked For Backup Exclusion		MASWE-0006	MASTG-BEST-0023	MASTG-KNOW-0102	static, code
+ios	MASVS-STORAGE	MASTG-TEST-0297	Sensitive Data Exposure Through Logging APIs		MASWE-0005	MASTG-BEST-0022	MASTG-KNOW-0101	static, code
+ios	MASVS-STORAGE	MASTG-TEST-0300	References to APIs for Storing Unencrypted Data in Private Storage		MASWE-0001	MASTG-BEST-0024	MASTG-KNOW-0091, MASTG-KNOW-0057, MASTG-KNOW-0108	static, code
+ios	MASVS-STORAGE	MASTG-TEST-0303	References to APIs for Storing Unencrypted Data in Shared Storage		MASWE-0002	MASTG-BEST-0024	MASTG-KNOW-0122, MASTG-KNOW-0091, MASTG-KNOW-0057, MASTG-KNOW-0108	static, code
+ios	MASVS-STORAGE	MASTG-TEST-0313	References to APIs for Preventing Keyboard Caching of Text Fields		MASWE-0036	MASTG-BEST-0026	MASTG-KNOW-0100	static, code, manual
+ios	MASVS-STORAGE	MASTG-TEST-0388	References to Sensitive Data Stored Unprotected in Shared App Group Containers		MASWE-0001	MASTG-BEST-0068	MASTG-KNOW-0082	static, code, manual

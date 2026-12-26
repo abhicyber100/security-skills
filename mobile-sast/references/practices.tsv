@@ -1,0 +1,76 @@
+platform	id	title	source_path
+android	MASTG-BEST-0001	Use Secure Random Number Generator APIs	best-practices/MASTG-BEST-0001.md
+android	MASTG-BEST-0002	Remove Logging Code	best-practices/MASTG-BEST-0002.md
+android	MASTG-BEST-0003	Comply with Privacy Regulations and Best Practices	best-practices/MASTG-BEST-0003.md
+android	MASTG-BEST-0004	Exclude Sensitive Data from Backups	best-practices/MASTG-BEST-0004.md
+android	MASTG-BEST-0005	Use Secure Encryption Modes	best-practices/MASTG-BEST-0005.md
+android	MASTG-BEST-0006	Use Up-to-Date APK Signing Schemes	best-practices/MASTG-BEST-0006.md
+android	MASTG-BEST-0007	Debuggable Flag Disabled in the AndroidManifest	best-practices/MASTG-BEST-0007.md
+android	MASTG-BEST-0008	Debugging Disabled for WebViews	best-practices/MASTG-BEST-0008.md
+android	MASTG-BEST-0009	Use Secure Encryption Algorithms	best-practices/MASTG-BEST-0009.md
+android	MASTG-BEST-0010	Use Up-to-Date minSdkVersion	best-practices/MASTG-BEST-0010.md
+android	MASTG-BEST-0011	Securely Load File Content in a WebView	best-practices/MASTG-BEST-0011.md
+android	MASTG-BEST-0012	Disable JavaScript in WebViews	best-practices/MASTG-BEST-0012.md
+android	MASTG-BEST-0013	Disable Content Provider Access in WebViews	best-practices/MASTG-BEST-0013.md
+android	MASTG-BEST-0014	Preventing Screenshots and Screen Recording	best-practices/MASTG-BEST-0014.md
+android	MASTG-BEST-0015	Use `setRecentsScreenshotEnabled` to Prevent Screenshots When Backgrounded	best-practices/MASTG-BEST-0015.md
+android	MASTG-BEST-0016	Use `SECURE_FLAG` to Prevent Screenshots and Screen Recording	best-practices/MASTG-BEST-0016.md
+android	MASTG-BEST-0017	Use `setSecure` to Prevent Screenshots in SurfaceViews	best-practices/MASTG-BEST-0017.md
+android	MASTG-BEST-0018	Use `SecureFlagPolicy.SecureOn` to Prevent Screenshots in Compose Components	best-practices/MASTG-BEST-0018.md
+android	MASTG-BEST-0019	Use Non-Caching Input Types for Sensitive Fields	best-practices/MASTG-BEST-0019.md
+android	MASTG-BEST-0020	Update the GMS Security Provider	best-practices/MASTG-BEST-0020.md
+android	MASTG-BEST-0021	Ensure Proper Error and Exception Handling	best-practices/MASTG-BEST-0021.md
+ios	MASTG-BEST-0022	Disable Verbose and Debug Logging in Production Builds	best-practices/MASTG-BEST-0022.md
+ios	MASTG-BEST-0023	Exclude Sensitive Information from Backups	best-practices/MASTG-BEST-0023.md
+ios	MASTG-BEST-0024	Store Data Encrypted in App Sandbox Directory	best-practices/MASTG-BEST-0024.md
+ios	MASTG-BEST-0025	Use Secure Random Number Generator APIs	best-practices/MASTG-BEST-0025.md
+ios	MASTG-BEST-0026	Preventing Keyboard Caching for Sensitive Text Inputs	best-practices/MASTG-BEST-0026.md
+android	MASTG-BEST-0027	Preventing Sensitive Data Exposure in Notifications	best-practices/MASTG-BEST-0027.md
+android	MASTG-BEST-0028	WebViews Cache Cleanup	best-practices/MASTG-BEST-0028.md
+generic	MASTG-BEST-0029	Implementing Resilience and RASP Signals	best-practices/MASTG-BEST-0029.md
+generic	MASTG-BEST-0030	Implementing Root Detection	best-practices/MASTG-BEST-0030.md
+android	MASTG-BEST-0031	Enforce Strong Biometrics for Sensitive Operations	best-practices/MASTG-BEST-0031.md
+ios	MASTG-BEST-0032	Migrate from UIWebView to WKWebView	best-practices/MASTG-BEST-0032.md
+ios	MASTG-BEST-0033	Securely Load File Content in a WebView	best-practices/MASTG-BEST-0033.md
+ios	MASTG-BEST-0034	Validate WebView Input	best-practices/MASTG-BEST-0034.md
+android	MASTG-BEST-0035	Prefer Origin Scoped Messaging Over Legacy JavaScript Bridges	best-practices/MASTG-BEST-0035.md
+android	MASTG-BEST-0036	Use Cryptographic Binding for Biometric Authentication	best-practices/MASTG-BEST-0036.md
+android	MASTG-BEST-0037	Invalidate Biometric Keys on Enrollment Changes	best-practices/MASTG-BEST-0037.md
+android	MASTG-BEST-0038	Require Explicit User Confirmation for Biometric Authentication	best-practices/MASTG-BEST-0038.md
+android	MASTG-BEST-0039	Prevent SQL Injection in ContentProviders	best-practices/MASTG-BEST-0039.md
+android	MASTG-BEST-0040	Preventing Overlay Attacks	best-practices/MASTG-BEST-0040.md
+android	MASTG-BEST-0041	Hardening Against Runtime Hooking	best-practices/MASTG-BEST-0041.md
+ios	MASTG-BEST-0042	Use Strong TLS Settings in ATS Configuration	best-practices/MASTG-BEST-0042.md
+ios	MASTG-BEST-0043	Enforce Strong TLS Settings When ATS Doesn't Apply	best-practices/MASTG-BEST-0043.md
+ios	MASTG-BEST-0044	Mask Sensitive Data in Text Input Fields	best-practices/MASTG-BEST-0044.md
+ios	MASTG-BEST-0045	Limit Sensitive Data Exposure Through iOS IPC Channels	best-practices/MASTG-BEST-0045.md
+android	MASTG-BEST-0046	Hardening Against Emulation	best-practices/MASTG-BEST-0046.md
+android	MASTG-BEST-0047	Continuous Anti-Debugging Checks	best-practices/MASTG-BEST-0047.md
+ios	MASTG-BEST-0048	Hardening Against Reverse Engineering Tools	best-practices/MASTG-BEST-0048.md
+android	MASTG-BEST-0049	Restrict and Validate Access to Exported Content Providers	best-practices/MASTG-BEST-0049.md
+android	MASTG-BEST-0050	Store Data Encrypted in App Sandbox Directory	best-practices/MASTG-BEST-0050.md
+ios	MASTG-BEST-0051	Minimize iOS Permissions and Entitlements	best-practices/MASTG-BEST-0051.md
+android	MASTG-BEST-0052	Restrict Access to Android App Components	best-practices/MASTG-BEST-0052.md
+ios	MASTG-BEST-0053	Hardening Against Virtual Devices	best-practices/MASTG-BEST-0053.md
+ios	MASTG-BEST-0054	Validate Input Parameters in Custom URL Scheme Handlers	best-practices/MASTG-BEST-0054.md
+ios	MASTG-BEST-0055	Validate Source Application in Custom URL Scheme Handlers	best-practices/MASTG-BEST-0055.md
+android	MASTG-BEST-0056	Use Explicit Intents for Internal IPC	best-practices/MASTG-BEST-0056.md
+android	MASTG-BEST-0057	Sanitize Data Coming from External Components	best-practices/MASTG-BEST-0057.md
+ios	MASTG-BEST-0058	Restrict Native Functionality Exposed Through WebView Bridges	best-practices/MASTG-BEST-0058.md
+ios	MASTG-BEST-0059	Render Sensitive UI as Native Views Over the WebView	best-practices/MASTG-BEST-0059.md
+ios	MASTG-BEST-0060	Use Native Views for Sensitive Text Entry Over a WebView	best-practices/MASTG-BEST-0060.md
+ios	MASTG-BEST-0061	Use WKContentWorld Isolation for DOM Inspection Scripts	best-practices/MASTG-BEST-0061.md
+ios	MASTG-BEST-0062	Use WKScriptMessageHandlerWithReply to Return Data to JavaScript	best-practices/MASTG-BEST-0062.md
+android	MASTG-BEST-0063	Use Immutable PendingIntents with Explicit Intents	best-practices/MASTG-BEST-0063.md
+ios	MASTG-BEST-0064	Use Safe APIs for Object Deserialization	best-practices/MASTG-BEST-0064.md
+ios	MASTG-BEST-0065	Implementing Storage Integrity Checks on iOS	best-practices/MASTG-BEST-0065.md
+android	MASTG-BEST-0066	Implementing Storage Integrity Checks on Android	best-practices/MASTG-BEST-0066.md
+ios	MASTG-BEST-0067	Implementing Source Code Integrity Checks on iOS	best-practices/MASTG-BEST-0067.md
+ios	MASTG-BEST-0068	Secure Data Sharing Between App Extensions and Containing Apps	best-practices/MASTG-BEST-0068.md
+ios	MASTG-BEST-0069	Keep Sensitive Input on the System Keyboard	best-practices/MASTG-BEST-0069.md
+android	MASTG-BEST-0070	Verify Android App Links with autoVerify and Digital Asset Links	best-practices/MASTG-BEST-0070.md
+android	MASTG-BEST-0071	Validate Input Parameters in Deep Link and Custom URL Scheme Handlers	best-practices/MASTG-BEST-0071.md
+ios	MASTG-BEST-0072	Validate Input Parameters in Universal Link Handlers	best-practices/MASTG-BEST-0072.md
+ios	MASTG-BEST-0073	Properly Validate Server Trust in URLSessionDelegate and WKNavigationDelegate	best-practices/MASTG-BEST-0073.md
+ios	MASTG-BEST-0074	Implementing Anti-Debugging Checks on iOS	best-practices/MASTG-BEST-0074.md
+android	MASTG-BEST-0075	Restricting Accessibility Service Access to Sensitive Views	best-practices/MASTG-BEST-0075.md

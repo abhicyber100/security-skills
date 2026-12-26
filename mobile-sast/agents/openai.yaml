@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mobile SAST"
+  short_description: "Review Android and iOS release source against MASTG"
+  default_prompt: "Use $mobile-sast to review this mobile project and report source-backed security findings."
