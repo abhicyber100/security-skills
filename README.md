@@ -1,6 +1,6 @@
 # Security Skills
 
-A collection of [Agent Skills](https://agentskills.io/) for **authorized** security work: application/API/cloud/infrastructure penetration testing and Android/iOS security review.
+A collection of Agent Skills for **authorized** security work: application/API/cloud/infrastructure penetration testing and Android/iOS security review.
 
 The skills support **both static analysis and dynamic analysis**:
 
